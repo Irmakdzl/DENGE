@@ -1,0 +1,63 @@
+# --- DENGE: never commit secrets or user data ---
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+backend/.venv/
+backend/venv/
+*.egg-info/
+dist/
+build/
+pip-wheel-metadata/
+
+# Node
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+
+# Databases / local data (NEVER commit real user data)
+*.db
+*.sqlite
+*.sqlite3
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Uploads / private
+uploads/
+private/
+credentials.json
+secrets.json
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Test/coverage
+.coverage
+htmlcov/
+.pytest_cache/
+backend/.pytest_cache/
+coverage/
+
+# Misc
+.dev_secret_key
+backend/.dev_secret_key
